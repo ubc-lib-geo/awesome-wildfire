@@ -46,7 +46,8 @@
 
 - [Current Wildfire Activity](https://www2.gov.bc.ca/gov/content/safety/wildfire-status/wildfire-situation)
 - [B.C. Wildfire Dashboard](https://governmentofbc.maps.arcgis.com/apps/opsdashboard/index.html#/f0ac328d88c74d07aa2ee385abe2a41b)
-- [EOSDIS Worldview](https://worldview.earthdata.nasa.gov/?v=-150.93631888618643,27.400561971879853,-83.36428046569551,60.37712447187985&l=Reference_Labels_15m,Reference_Features_15m,Coastlines_15m(hidden),VIIRS_SNPP_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor&lg=false&tr=california_british_columbia_wildfires_summer_2018&t=2018-08-17-T00%3A00%3A00Z) - Interactive map of British Columbia 2018 wildfire. 
+- [EOSDIS Worldview](https://worldview.earthdata.nasa.gov/?v=-150.93631888618643,27.400561971879853,-83.36428046569551,60.37712447187985&l=Reference_Labels_15m,Reference_Features_15m,Coastlines_15m(hidden),VIIRS_SNPP_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor&lg=false&tr=california_british_columbia_wildfires_summer_2018&t=2018-08-17-T00%3A00%3A00Z) - Interactive map of British Columbia 2018 wildfire.
+- [Infernis](https://infernis.ca) - Open-source ML-powered wildfire risk prediction engine for British Columbia. Provides daily predictions at 5km resolution via a free REST API. ([GitHub](https://github.com/argonBIsystems/infernis), [API docs](https://infernis.ca/v1/docs))
 
 ### Manitoba
 
