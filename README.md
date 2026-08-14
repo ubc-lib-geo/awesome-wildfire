@@ -34,6 +34,7 @@
 - [GFMC Early Warning Portal](https://gfmc.online/fwf/fwf.html) - Daily global and regional fire weather and climate forecasts.
 - [FireSmoke Canada](https://firesmoke.ca/) - Canadian portal for information and resources about smoke from wildland fires.
 - [NASA Earthdata Wildfires Toolkit](https://earthdata.nasa.gov/learn/toolkits/wildfires)
+- [kanari](https://kanari.io) - Free worldwide real-time wildfire map covering Canada: early satellite detections, firefighting aircraft tracking and open data (CC BY 4.0).
 
 ## Regional Resources
 
